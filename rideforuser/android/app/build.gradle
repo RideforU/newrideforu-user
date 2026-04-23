@@ -1,0 +1,44 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+    id "com.google.gms.google-services" // only if you use Firebase
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace "com.cits.rideforu"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.cits.rideforu"
+        minSdkVersion 24 //flutter.minSdkVersion
+        targetSdk 35
+        versionCode 2
+        versionName "1.0.0"
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+        coreLibraryDesugaringEnabled true
+
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+}
+
+dependencies {
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:2.1.0"
+//    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.23"
+    implementation platform("com.google.firebase:firebase-bom:32.7.2")
+    implementation "com.google.firebase:firebase-analytics"
+    coreLibraryDesugaring "com.android.tools:desugar_jdk_libs:2.1.4"
+}

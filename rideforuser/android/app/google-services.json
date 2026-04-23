@@ -1,0 +1,171 @@
+{
+  "project_info": {
+    "project_number": "944415014277",
+    "firebase_url": "https://rideforyou-1c74-default-rtdb.firebaseio.com",
+    "project_id": "rideforyou-1c74",
+    "storage_bucket": "rideforyou-1c74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944415014277:android:7d61e99420339783e558ec",
+        "android_client_info": {
+          "package_name": "com.cits.rideforu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "944415014277-6hfa0ck5gq148c1tsi28i2oepi0b0cck.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforu",
+            "certificate_hash": "9fe35bfbf474a37f47ecc3c22546461f69ff5f72"
+          }
+        },
+        {
+          "client_id": "944415014277-8io52shiek9lm31679bvfc712f53vs0g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforu",
+            "certificate_hash": "72a0a740c7686f2dcf0875c9e1ea277a5aa15861"
+          }
+        },
+        {
+          "client_id": "944415014277-h2kt58k02bh41805kl1uelrsuqkp0ggl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforu",
+            "certificate_hash": "ef7ef30843bfb35de97769896db9d4e588bc70f4"
+          }
+        },
+        {
+          "client_id": "944415014277-l7787pms2tbkjthirha8j2597bkcskio.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforu",
+            "certificate_hash": "fbf1a98696d57fc057d86d9e960124f6b63ea6c1"
+          }
+        },
+        {
+          "client_id": "944415014277-us19v06b62h4mb3udpkqg0q6orvm4nlo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforu",
+            "certificate_hash": "7ffca8235f23e875b31c9edb3df2a044746429d4"
+          }
+        },
+        {
+          "client_id": "944415014277-bf12se8ds0vldbhaijr8fnce3qetlq4q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3UqtVgsyF9tZLSDWE6DJa5gs4FQclBfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "944415014277-bf12se8ds0vldbhaijr8fnce3qetlq4q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "944415014277-enmgk93n9hcuhemkdev9goaui76pusgq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "bundle.id"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944415014277:android:6c75f924a4a46caee558ec",
+        "android_client_info": {
+          "package_name": "com.cits.rideforudrider"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "944415014277-3l2gfkheis4of2f1sr5g01lqb2efeqtf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforudrider",
+            "certificate_hash": "9fe35bfbf474a37f47ecc3c22546461f69ff5f72"
+          }
+        },
+        {
+          "client_id": "944415014277-b0i6es8neu4ghlu3v6f2qds8e1tcsf6m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforudrider",
+            "certificate_hash": "fbf1a98696d57fc057d86d9e960124f6b63ea6c1"
+          }
+        },
+        {
+          "client_id": "944415014277-kro9shqqmguilb94akqfan075vid9rgb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforudrider",
+            "certificate_hash": "019ef9f0592c19a3fd7e6318ce0a538f47cbcc7a"
+          }
+        },
+        {
+          "client_id": "944415014277-piu91k8uqiqfko8g746fcap015mromo1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforudrider",
+            "certificate_hash": "7ca7893b1926e10dfbe254f1ceabc72aec5f70c1"
+          }
+        },
+        {
+          "client_id": "944415014277-r134g3hphao0fiir8dfv86h1cv02mu62.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforudrider",
+            "certificate_hash": "72a0a740c7686f2dcf0875c9e1ea277a5aa15861"
+          }
+        },
+        {
+          "client_id": "944415014277-vhlqna27khms5puanvvhqecp67fl34uf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cits.rideforudrider",
+            "certificate_hash": "7ffca8235f23e875b31c9edb3df2a044746429d4"
+          }
+        },
+        {
+          "client_id": "944415014277-bf12se8ds0vldbhaijr8fnce3qetlq4q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3UqtVgsyF9tZLSDWE6DJa5gs4FQclBfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "944415014277-bf12se8ds0vldbhaijr8fnce3qetlq4q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "944415014277-enmgk93n9hcuhemkdev9goaui76pusgq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "bundle.id"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
